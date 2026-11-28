@@ -1890,3 +1890,19 @@ input, select, textarea {
 				letter-spacing: 0.2rem;
 			}
 		}
+
+/* Skills categories */
+
+		#skills .skills-category {
+			margin: 1.75rem 0 0.75rem;
+			font-size: 0.8rem;
+		}
+
+		#skills .skills-list {
+			margin-bottom: 1rem;
+		}
+
+		#skills .skills-list li {
+			break-inside: avoid;
+			-webkit-column-break-inside: avoid;
+		}
