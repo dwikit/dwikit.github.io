@@ -1796,6 +1796,14 @@ input, select, textarea {
 			opacity: 0.8;
 		}
 
+		#leadership .leadership-pillar {
+			clear: both;
+			margin: 1.5rem 0 0.5rem;
+			font-size: 0.7rem;
+			letter-spacing: 0.25rem;
+			opacity: 0.75;
+		}
+
 		#leadership .leadership-list {
 			columns: 1;
 			-webkit-columns: 1;
