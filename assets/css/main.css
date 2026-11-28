@@ -1786,3 +1786,51 @@ input, select, textarea {
 			border-width: 0.7rem 0 0.7rem 1.1rem;
 			border-color: transparent transparent transparent #fff;
 		}
+
+/* Leadership section (Nov 2026) */
+
+		#leadership .leadership-role {
+			margin: -0.5rem 0 1rem;
+			font-size: 0.8rem;
+			letter-spacing: 0.05rem;
+			opacity: 0.8;
+		}
+
+		#leadership .leadership-list {
+			columns: 1;
+			-webkit-columns: 1;
+			-moz-columns: 1;
+		}
+
+		#leadership .leadership-list li {
+			margin-bottom: 0.6rem;
+		}
+
+		#leadership .leadership-actions {
+			margin-top: 2rem;
+		}
+
+	/* Five nav items: tighten spacing so the row fits before the phone layout stacks it. */
+
+		@media screen and (max-width: 980px) {
+			#header nav ul li a {
+				min-width: 0;
+				padding: 0 0.85rem 0 1.05rem;
+				letter-spacing: 0.15rem;
+			}
+		}
+
+		@media screen and (max-width: 736px) {
+			#header nav ul li a {
+				padding: 0 0.6rem 0 0.75rem;
+				letter-spacing: 0.08rem;
+				font-size: 0.7rem;
+			}
+		}
+
+		@media screen and (max-width: 480px) {
+			#header nav ul li a {
+				font-size: 0.8rem;
+				letter-spacing: 0.2rem;
+			}
+		}
