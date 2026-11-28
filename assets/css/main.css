@@ -1906,3 +1906,9 @@ input, select, textarea {
 			break-inside: avoid;
 			-webkit-column-break-inside: avoid;
 		}
+
+/* Header: one line per role at every width */
+
+		#header .content p .header-line {
+			display: block;
+		}
